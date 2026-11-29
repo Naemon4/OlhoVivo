@@ -1,0 +1,33 @@
+{
+  "opcao": {
+    "codigo_linha": 2506,
+    "letreiro": "8000-1",
+    "sentido": 1,
+    "embarque": {
+      "cp": 7014417,
+      "np": "ANGELICA B/C",
+      "ed": "AV   ANGELICA",
+      "py": -23.534564,
+      "px": -46.654302
+    },
+    "desembarque": {
+      "cp": 480014961,
+      "np": "CATAO B/C",
+      "ed": "R FAUSTOLO/ R ROMA",
+      "py": -23.523407,
+      "px": -46.700541
+    },
+    "dist_origem_embarque_m": 33,
+    "dist_desembarque_destino_m": 33,
+    "caminhada_total_m": 66,
+    "ordem_confirmada": false,
+    "paradas_intermediarias": []
+  },
+  "previsao": null,
+  "avisos": [
+    "⚠️ Previsão indisponível: Previsão de chegada indisponível. (código 404)"
+  ],
+  "observacoes": [
+    "ℹ️ A API não informa a ordem do trajeto das paradas: embarque e desembarque foram escolhidos pela menor caminhada e as paradas intermediárias não puderam ser listadas."
+  ]
+}
